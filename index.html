@@ -3,10 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MD Rehan — Frontend Developer</title>
-  <meta name="description" content="Mohammed Rehan Inamdar — Frontend Developer passionate about building responsive, user-friendly web experiences." />
+  <title>MD Rehan — Web Developer</title>
+  <meta name="description" content="Mohammed Rehan Inamdar — Web Developer and B.Tech Computer Science Engineering student at SGGS IE&T, Nanded. Building responsive, user-friendly web applications with React, Next.js, Node.js, and MongoDB." />
+  <link rel="canonical" href="https://rehan-portfolio-brown.vercel.app/" />
+
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rehan-portfolio-brown.vercel.app/" />
+  <meta property="og:title" content="MD Rehan — Web Developer" />
+  <meta property="og:description" content="Web Developer and B.Tech CSE student building responsive, user-friendly full-stack web applications." />
+  <meta property="og:image" content="https://rehan-portfolio-brown.vercel.app/images/portfolio.png" />
+  <meta property="og:site_name" content="Rehan.dev" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://rehan-portfolio-brown.vercel.app/" />
+  <meta name="twitter:title" content="MD Rehan — Web Developer" />
+  <meta name="twitter:description" content="Web Developer and B.Tech CSE student building responsive, user-friendly full-stack web applications." />
+  <meta name="twitter:image" content="https://rehan-portfolio-brown.vercel.app/images/portfolio.png" />
 
   <!-- Favicon: circular R logo -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
 
@@ -37,17 +55,17 @@
       </ul>
 
       <div class="nav-right">
-        <a href="resume.pdf" download class="btn-resume">
-          <i class="ri-download-line"></i> Resume
+        <a href="resume.pdf" download="Mohammed_Rehan_Inamdar_Resume.pdf" class="btn-resume">
+          <i class="ri-download-line" aria-hidden="true"></i> Resume
         </a>
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
 
     <!-- Mobile Menu -->
-    <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
       <ul>
         <li><button class="mobile-link" data-tab="home">Home</button></li>
         <li><button class="mobile-link" data-tab="about">About</button></li>
@@ -55,7 +73,7 @@
         <li><button class="mobile-link" data-tab="projects">Projects</button></li>
 
         <li><button class="mobile-link" data-tab="contact">Contact</button></li>
-        <li><a href="resume.pdf" download class="mobile-link resume-mobile">Download Resume</a></li>
+        <li><a href="resume.pdf" download="Mohammed_Rehan_Inamdar_Resume.pdf" class="mobile-link resume-mobile">Download Resume</a></li>
       </ul>
     </div>
   </nav>
@@ -82,36 +100,37 @@
           </h1>
 
           <p class="hero-tagline">
-            Frontend Developer
+            Web Developer
             <span class="tagline-divider">|</span>
-            Building responsive &amp; user-friendly websites
+            Building Modern Web Applications
           </p>
 
           <p class="hero-intro">
-            Frontend Developer passionate about building responsive and user-friendly websites.
-            I love turning ideas into real web experiences using modern technologies.
+            I'm a Web Developer and Computer Science Engineering student passionate about building responsive,
+            user-friendly and functional web applications. I work with modern frontend and backend technologies
+            to turn ideas into real-world digital experiences.
           </p>
 
           <div class="hero-buttons">
             <button class="btn-primary" data-tab="projects">
               <span>View Projects</span>
-              <i class="ri-arrow-right-line"></i>
+              <i class="ri-arrow-right-line" aria-hidden="true"></i>
             </button>
-            <a href="resume.pdf" download class="btn-secondary">
-              <i class="ri-download-2-line"></i>
+            <a href="resume.pdf" download="Mohammed_Rehan_Inamdar_Resume.pdf" class="btn-secondary">
+              <i class="ri-download-2-line" aria-hidden="true"></i>
               <span>Download Resume</span>
             </a>
           </div>
 
           <div class="hero-socials">
-            <a href="https://github.com/mdrehaninamdar0777-design" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
-              <i class="ri-github-fill"></i>
+            <a href="https://github.com/mdrehaninamdar0777-design" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+              <i class="ri-github-fill" aria-hidden="true"></i>
             </a>
-            <a href="https://www.linkedin.com/in/mohammed-rehan-inamdar-867485394/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
-              <i class="ri-linkedin-fill"></i>
+            <a href="https://www.linkedin.com/in/md-rehan-inamdar/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+              <i class="ri-linkedin-fill" aria-hidden="true"></i>
             </a>
-            <a href="mailto:md.rehaninamdar0777@gmail.com" class="social-icon" aria-label="Email">
-              <i class="ri-mail-fill"></i>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=md.rehaninamdar0777%40gmail.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Email">
+              <i class="ri-mail-fill" aria-hidden="true"></i>
             </a>
           </div>
         </div>
@@ -121,7 +140,9 @@
             <div class="profile-ring-inner">
               <img
                 src="images/profile.jpg"
-                alt="MD Rehan"
+                alt="Mohammed Rehan Inamdar"
+                width="1073"
+                height="990"
                 class="profile-img"
                 onerror="this.src='https://ui-avatars.com/api/?name=MD+Rehan&background=111827&color=3b82f6&size=400&bold=true&font-size=0.35'"
               />
@@ -140,76 +161,112 @@
     <section class="tab-panel section-alt" id="tab-about">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-label">// 01. about_me</span>
           <h2 class="section-title">Who I Am</h2>
         </div>
 
         <div class="about-grid">
           <div class="about-cards reveal">
             <div class="info-card">
-              <i class="ri-user-3-line card-icon"></i>
+              <i class="ri-user-3-line card-icon" aria-hidden="true"></i>
               <div>
                 <span class="card-label">Full Name</span>
                 <span class="card-value">Mohammed Rehan Inamdar</span>
               </div>
             </div>
             <div class="info-card">
-              <i class="ri-graduation-cap-line card-icon"></i>
+              <i class="ri-code-box-line card-icon" aria-hidden="true"></i>
+              <div>
+                <span class="card-label">Designation</span>
+                <span class="card-value">Web Developer</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="ri-graduation-cap-line card-icon" aria-hidden="true"></i>
               <div>
                 <span class="card-label">Degree</span>
                 <span class="card-value">B.Tech — Computer Science Engineering</span>
               </div>
             </div>
             <div class="info-card">
-              <i class="ri-calendar-line card-icon"></i>
+              <i class="ri-calendar-line card-icon" aria-hidden="true"></i>
               <div>
-                <span class="card-label">Year</span>
-                <span class="card-value">Second Year Student</span>
+                <span class="card-label">Academic Year</span>
+                <span class="card-value">Third Year · 6th Semester (Expected Graduation: 2028)</span>
               </div>
             </div>
             <div class="info-card">
-              <i class="ri-building-2-line card-icon"></i>
+              <i class="ri-building-2-line card-icon" aria-hidden="true"></i>
               <div>
                 <span class="card-label">College</span>
-                <span class="card-value">SGGS IE&amp;T, Nanded</span>
+                <span class="card-value">SGGSIE&amp;T, Nanded</span>
               </div>
             </div>
             <div class="info-card">
-              <i class="ri-map-pin-line card-icon"></i>
+              <i class="ri-map-pin-line card-icon" aria-hidden="true"></i>
               <div>
                 <span class="card-label">Location</span>
                 <span class="card-value">Maharashtra, India</span>
               </div>
             </div>
+            <a href="https://www.linkedin.com/in/md-rehan-inamdar/" target="_blank" rel="noopener noreferrer" class="info-card info-card--link">
+              <i class="ri-linkedin-box-fill card-icon" aria-hidden="true"></i>
+              <div>
+                <span class="card-label">LinkedIn</span>
+                <span class="card-value">linkedin.com/in/md-rehan-inamdar</span>
+              </div>
+            </a>
           </div>
 
           <div class="about-bio reveal">
             <p>
-              I'm a passionate <strong>Frontend Developer</strong> currently pursuing my B.Tech in Computer
-              Science Engineering at Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded.
+              I'm a <strong>Web Developer</strong> currently pursuing my B.Tech in Computer Science Engineering at
+              Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded.
             </p>
             <p>
-              My journey into web development started with curiosity — I wanted to understand how the beautiful
-              interfaces I used every day were built. That curiosity turned into a deep love for crafting
-              <strong>responsive, accessible, and visually compelling</strong> web experiences.
+              My interests include frontend development, backend development, database management and building
+              modern web applications. I enjoy working with technologies such as <strong>React.js, Next.js,
+              Node.js, Express.js, MongoDB and Firebase</strong>.
             </p>
             <p>
-              I'm currently sharpening my skills in modern frontend technologies while building real-world
-              projects. I believe in <strong>learning by doing</strong> — every project teaches me something new.
+              I believe in <strong>learning by building real-world projects</strong>. Through projects such as
+              <strong>BuildStack</strong> and <strong>SpendWise</strong>, I continue to strengthen my
+              development, problem-solving and software engineering skills.
+            </p>
+            <p>
+              I'm currently open to <strong>software engineering internships</strong>, web development
+              opportunities and meaningful collaborations.
             </p>
             <div class="about-stats">
               <div class="stat">
-                <span class="stat-number">3+</span>
-                <span class="stat-label">Projects Built</span>
+                <span class="stat-number">3</span>
+                <span class="stat-label">Projects Showcased</span>
               </div>
               <div class="stat">
-                <span class="stat-number">6+</span>
-                <span class="stat-label">Tech Skills</span>
+                <span class="stat-number">24</span>
+                <span class="stat-label">Technical Skills</span>
               </div>
               <div class="stat">
-                <span class="stat-number">2nd</span>
-                <span class="stat-label">Year CSE</span>
+                <span class="stat-number">3rd</span>
+                <span class="stat-label">Year CSE · 2028</span>
               </div>
+            </div>
+
+            <div class="linkedin-network-card">
+              <div class="linkedin-network-info">
+                <div class="linkedin-brand-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="#0A66C2" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="linkedin-network-title">Professional Network</h3>
+                  <p class="linkedin-network-meta">Approximately 1K followers · 500+ connections</p>
+                </div>
+              </div>
+              <a href="https://www.linkedin.com/in/md-rehan-inamdar/" target="_blank" rel="noopener noreferrer" class="linkedin-network-btn">
+                <span>View LinkedIn Profile</span>
+                <i class="ri-external-link-line" aria-hidden="true"></i>
+              </a>
             </div>
           </div>
         </div>
@@ -220,71 +277,133 @@
     <section class="tab-panel" id="tab-skills">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-label">// 02. skills</span>
           <h2 class="section-title">What I Work With</h2>
         </div>
 
-        <div class="skills-grid">
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-html5-fill skill-icon" style="color:#e34f26;"></i></div>
-            <span class="skill-name">HTML5</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        <div class="skills-controls reveal">
+          <div class="skills-filters" role="group" aria-label="Filter skills by category">
+            <button type="button" class="skill-filter active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="skill-filter" data-filter="programming" aria-pressed="false">Programming</button>
+            <button type="button" class="skill-filter" data-filter="frontend" aria-pressed="false">Frontend</button>
+            <button type="button" class="skill-filter" data-filter="backend" aria-pressed="false">Backend</button>
+            <button type="button" class="skill-filter" data-filter="database" aria-pressed="false">Database</button>
+            <button type="button" class="skill-filter" data-filter="authentication" aria-pressed="false">Authentication</button>
+            <button type="button" class="skill-filter" data-filter="tools" aria-pressed="false">Tools</button>
+            <button type="button" class="skill-filter" data-filter="cs-fundamentals" aria-pressed="false">CS Fundamentals</button>
           </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-css3-fill skill-icon" style="color:#264de4;"></i></div>
-            <span class="skill-name">CSS3</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-javascript-fill skill-icon" style="color:#f7df1e;"></i></div>
-            <span class="skill-name">JavaScript</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-code-s-slash-fill skill-icon" style="color:#5382a1;"></i></div>
-            <span class="skill-name">Java</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-git-branch-fill skill-icon" style="color:#f05032;"></i></div>
-            <span class="skill-name">Git</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-github-fill skill-icon" style="color:#fff;"></i></div>
-            <span class="skill-name">GitHub</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-terminal-fill skill-icon" style="color:#a8b9cc;"></i></div>
+          <p class="skills-count" id="skillsCount" aria-live="polite">Showing 24 of 24 skills</p>
+        </div>
+
+        <div class="skills-grid reveal" id="skillsGrid">
+          <!-- Programming -->
+          <div class="skill-card" data-category="programming">
+            <div class="skill-icon-wrap"><img src="images/icons/c.svg" alt="C Programming logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
             <span class="skill-name">C Programming</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
           </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-smartphone-line skill-icon" style="color:#3b82f6;"></i></div>
-            <span class="skill-name">Responsive Design</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <div class="skill-card" data-category="programming">
+            <div class="skill-icon-wrap"><img src="images/icons/java.svg" alt="Java logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">Java</span>
           </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-puzzle-2-fill skill-icon" style="color:#10b981;"></i></div>
-            <span class="skill-name">Problem Solving</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <div class="skill-card" data-category="programming">
+            <div class="skill-icon-wrap"><img src="images/icons/javascript.svg" alt="JavaScript logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">JavaScript</span>
           </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-brush-3-fill skill-icon" style="color:#a78bfa;"></i></div>
-            <span class="skill-name">UI Design</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+
+          <!-- Frontend -->
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap"><img src="images/icons/html5.svg" alt="HTML5 logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">HTML5</span>
           </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-database-2-fill skill-icon" style="color:#fb923c;"></i></div>
-            <span class="skill-name">OOP Concepts</span>
-            <div class="skill-bar"><div class="skill-fill" data-width="74"></div></div>
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap"><img src="images/icons/css3.svg" alt="CSS3 logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">CSS3</span>
           </div>
-          <div class="skill-card reveal">
-            <div class="skill-icon-wrap"><i class="ri-bar-chart-grouped-fill skill-icon" style="color:#facc15;"></i></div>
-            <span class="skill-name">DSA <em>(learning)</em></span>
-            <div class="skill-bar"><div class="skill-fill" data-width="40"></div></div>
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap"><img src="images/icons/react.svg" alt="React.js logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">React.js</span>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap"><img src="images/icons/nextjs.svg" alt="Next.js logo" width="38" height="38" loading="lazy" class="skill-logo skill-logo--nextjs" /></div>
+            <span class="skill-name">Next.js</span>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-icon-wrap"><img src="images/icons/tailwindcss.svg" alt="Tailwind CSS logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">Tailwind CSS</span>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon-wrap"><img src="images/icons/nodejs.svg" alt="Node.js logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">Node.js</span>
+          </div>
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon-wrap"><img src="images/icons/express.svg" alt="Express.js logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">Express.js</span>
+          </div>
+          <div class="skill-card" data-category="backend">
+            <div class="skill-icon-wrap"><i class="ri-arrow-left-right-line skill-icon" style="color:#38bdf8;" aria-hidden="true"></i></div>
+            <span class="skill-name">REST API</span>
+          </div>
+
+          <!-- Database -->
+          <div class="skill-card" data-category="database">
+            <div class="skill-icon-wrap"><img src="images/icons/mongodb.svg" alt="MongoDB logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">MongoDB</span>
+          </div>
+          <div class="skill-card" data-category="database">
+            <div class="skill-icon-wrap"><img src="images/icons/mongodbatlas.svg" alt="MongoDB Atlas logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">MongoDB Atlas</span>
+          </div>
+          <div class="skill-card" data-category="database">
+            <div class="skill-icon-wrap"><img src="images/icons/mongoose.svg" alt="Mongoose logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">Mongoose</span>
+          </div>
+          <div class="skill-card" data-category="database">
+            <div class="skill-icon-wrap"><i class="ri-hard-drive-2-fill skill-icon" style="color:#f59e0b;" aria-hidden="true"></i></div>
+            <span class="skill-name">LocalStorage</span>
+          </div>
+
+          <!-- Authentication -->
+          <div class="skill-card" data-category="authentication">
+            <div class="skill-icon-wrap"><img src="images/icons/firebase.svg" alt="Firebase Authentication logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">Firebase Authentication</span>
+          </div>
+          <div class="skill-card" data-category="authentication">
+            <div class="skill-icon-wrap"><img src="images/icons/jwt.svg" alt="JWT logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">JWT</span>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-card" data-category="tools">
+            <div class="skill-icon-wrap"><img src="images/icons/git.svg" alt="Git logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">Git</span>
+          </div>
+          <div class="skill-card" data-category="tools">
+            <div class="skill-icon-wrap"><img src="images/icons/github.svg" alt="GitHub logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">GitHub</span>
+          </div>
+          <div class="skill-card" data-category="tools">
+            <div class="skill-icon-wrap"><img src="images/icons/vscode.svg" alt="VS Code logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">VS Code</span>
+          </div>
+          <div class="skill-card" data-category="tools">
+            <div class="skill-icon-wrap"><img src="images/icons/npm.svg" alt="npm logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">npm</span>
+          </div>
+          <div class="skill-card" data-category="tools">
+            <div class="skill-icon-wrap"><img src="images/icons/vercel.svg" alt="Vercel logo" width="38" height="38" loading="lazy" class="skill-logo" /></div>
+            <span class="skill-name">Vercel</span>
+          </div>
+
+          <!-- CS Fundamentals -->
+          <div class="skill-card" data-category="cs-fundamentals">
+            <div class="skill-icon-wrap"><i class="ri-node-tree skill-icon" style="color:#facc15;" aria-hidden="true"></i></div>
+            <span class="skill-name">Data Structures &amp; Algorithms (DSA)</span>
             <span class="learning-badge">In Progress</span>
+          </div>
+          <div class="skill-card" data-category="cs-fundamentals">
+            <div class="skill-icon-wrap"><i class="ri-shapes-line skill-icon" style="color:#fb923c;" aria-hidden="true"></i></div>
+            <span class="skill-name">Object-Oriented Programming (OOP)</span>
           </div>
         </div>
       </div>
@@ -294,45 +413,41 @@
     <section class="tab-panel section-alt" id="tab-projects">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-label">// 03. projects</span>
           <h2 class="section-title">Things I've Built</h2>
         </div>
 
-        <!-- ── FEATURED PROJECT CARD ── -->
+        <!-- ── FEATURED PROJECT CARD: BuildStack ── -->
         <div class="project-card project-card--featured reveal">
 
           <div class="pc-image-wrap">
-            <div class="pc-browser-chrome">
-              <span class="pc-dot pc-dot--red"></span>
-              <span class="pc-dot pc-dot--yellow"></span>
-              <span class="pc-dot pc-dot--green"></span>
-              <span class="pc-browser-url">rehan.dev</span>
+            <div class="pc-image-body pc-image-body--buildstack">
+              <img src="images/buildstack.png" alt="BuildStack — Developer Learning Platform dashboard and roadmap interface" width="1897" height="902" loading="lazy" class="project-img" onerror="this.style.display='none'" />
             </div>
-            <div class="pc-image-body pc-image-body--portfolio">
-              <img src="images/portfolio.png" alt="Rehan.dev portfolio screenshot" class="project-img" onerror="this.style.display='none'" />
-              <img src="images/logo-full.png" alt="Rehan.Dev Portfolio preview" class="pc-preview-logo" />
-              <p class="pc-preview-label">Personal Portfolio Website</p>
-            </div>
-            <div class="pc-featured-badge"><i class="ri-star-fill"></i> Featured</div>
           </div>
 
           <div class="pc-body">
+            <div class="pc-featured-badge"><i class="ri-star-fill" aria-hidden="true"></i> Featured</div>
             <div class="pc-tech-stack">
-              <span class="pc-tag">HTML5</span>
-              <span class="pc-tag">CSS3</span>
-              <span class="pc-tag">JavaScript</span>
+              <span class="pc-tag">Next.js</span>
+              <span class="pc-tag">React</span>
+              <span class="pc-tag">Tailwind CSS</span>
+              <span class="pc-tag">Node.js</span>
+              <span class="pc-tag">Express.js</span>
+              <span class="pc-tag">MongoDB Atlas</span>
+              <span class="pc-tag">Firebase Auth</span>
             </div>
-            <h3 class="pc-title">Rehan.dev — Personal Portfolio</h3>
+            <h3 class="pc-title">BuildStack — Developer Learning Platform</h3>
             <p class="pc-desc">
-              A fully responsive personal portfolio built to showcase projects, skills, and development journey.
-              Features tab-based SPA navigation, smooth reveal animations, and a clean dark developer aesthetic.
+              A full-stack developer learning platform with structured career roadmaps, curated video tutorials and
+              documentation, original study notes, server-scored quizzes, practice challenges, personal notes,
+              bookmarks, and progress tracking across 4 domains and 27 skills.
             </p>
             <div class="pc-actions">
-              <a href="https://github.com/mdrehaninamdar0777-design" target="_blank" rel="noopener" class="pc-btn pc-btn--github">
-                <i class="ri-github-fill"></i> GitHub
+              <a href="https://github.com/mdrehaninamdar0777-design/buildstack" target="_blank" rel="noopener noreferrer" class="pc-btn pc-btn--github">
+                <i class="ri-github-fill" aria-hidden="true"></i> GitHub
               </a>
-              <a href="#" class="pc-btn pc-btn--live">
-                <i class="ri-external-link-line"></i> Live Demo
+              <a href="https://buildstack-alpha.vercel.app/" target="_blank" rel="noopener noreferrer" class="pc-btn pc-btn--live">
+                <i class="ri-external-link-line" aria-hidden="true"></i> Live Demo
               </a>
             </div>
           </div>
@@ -345,81 +460,61 @@
           <div class="project-card reveal">
             <div class="pc-image-wrap">
               <div class="pc-image-body pc-image-body--spendwise">
-                <img src="images/spendwise.png" alt="SpendWise expense tracker screenshot" class="project-img" onerror="this.style.display='none'" />
-                <div class="pc-mockup-ui">
-                  <div class="pc-mockup-bar">
-                    <span class="pc-mockup-dot green"></span>
-                    <span class="pc-mockup-label">Balance</span>
-                    <span class="pc-mockup-val">₹12,500</span>
-                  </div>
-                  <div class="pc-mockup-row income"><i class="ri-arrow-down-circle-fill"></i><span>Salary</span><span>+₹20,000</span></div>
-                  <div class="pc-mockup-row expense"><i class="ri-arrow-up-circle-fill"></i><span>Rent</span><span>-₹7,500</span></div>
-                  <div class="pc-mockup-row expense"><i class="ri-arrow-up-circle-fill"></i><span>Food</span><span>-₹3,200</span></div>
-                  <div class="pc-mockup-row income"><i class="ri-arrow-down-circle-fill"></i><span>Freelance</span><span>+₹5,000</span></div>
-                </div>
+                <img src="images/spendwise.png" alt="SpendWise — Personal Expense Tracker dashboard and transaction history" width="1896" height="895" loading="lazy" class="project-img" onerror="this.style.display='none'" />
               </div>
-              <div class="pc-overlay-icon"><i class="ri-wallet-3-line"></i></div>
+              <div class="pc-overlay-icon" aria-hidden="true"><i class="ri-wallet-3-line"></i></div>
             </div>
             <div class="pc-body">
               <div class="pc-tech-stack">
                 <span class="pc-tag">HTML5</span>
                 <span class="pc-tag">CSS3</span>
                 <span class="pc-tag">JavaScript</span>
+                <span class="pc-tag">Firebase Authentication</span>
                 <span class="pc-tag">LocalStorage</span>
               </div>
-              <h3 class="pc-title">SpendWise</h3>
+              <h3 class="pc-title">SpendWise — Personal Expense Tracker</h3>
               <p class="pc-desc">
-                An intuitive expense tracker for managing finances — log income and expenses, track balance in real-time,
-                and delete transactions. All data persists across sessions via localStorage.
+                A responsive personal finance management application that helps users track income, expenses and
+                budgets. Features Firebase Authentication (email/password, Google sign-in, password reset),
+                user-specific local financial records, financial summaries, transaction history, CSV import/export
+                with duplicate prevention and formula injection mitigation, and JSON backup support.
               </p>
               <div class="pc-actions">
-                <a href="https://github.com/mdrehaninamdar0777-design" target="_blank" rel="noopener" class="pc-btn pc-btn--github">
-                  <i class="ri-github-fill"></i> GitHub
+                <a href="https://github.com/mdrehaninamdar0777-design/SpendWise-Aoo" target="_blank" rel="noopener noreferrer" class="pc-btn pc-btn--github">
+                  <i class="ri-github-fill" aria-hidden="true"></i> GitHub
                 </a>
-                <a href="#" class="pc-btn pc-btn--live">
-                  <i class="ri-external-link-line"></i> Live Demo
+                <a href="https://spend-wise-aoo.vercel.app/" target="_blank" rel="noopener noreferrer" class="pc-btn pc-btn--live">
+                  <i class="ri-external-link-line" aria-hidden="true"></i> Live Demo
                 </a>
               </div>
             </div>
           </div>
 
-          <!-- Task Manager -->
+          <!-- Rehan.dev — Personal Portfolio -->
           <div class="project-card reveal">
             <div class="pc-image-wrap">
-              <div class="pc-image-body pc-image-body--tasks">
-                <img src="images/task.png" alt="Task Manager dashboard screenshot" class="project-img" onerror="this.style.display='none'" />
-                <div class="pc-mockup-ui">
-                  <div class="pc-mockup-bar">
-                    <span class="pc-mockup-dot accent"></span>
-                    <span class="pc-mockup-label">Tasks</span>
-                    <span class="pc-mockup-val">6 Total</span>
-                  </div>
-                  <div class="pc-mockup-task done"><i class="ri-checkbox-circle-fill"></i><span>Design landing page</span></div>
-                  <div class="pc-mockup-task done"><i class="ri-checkbox-circle-fill"></i><span>Fix navbar bug</span></div>
-                  <div class="pc-mockup-task pending"><i class="ri-checkbox-blank-circle-line"></i><span>Write unit tests</span></div>
-                  <div class="pc-mockup-task pending high"><i class="ri-checkbox-blank-circle-line"></i><span>Deploy to production</span></div>
-                </div>
+              <div class="pc-image-body pc-image-body--portfolio">
+                <img src="images/portfolio.png" alt="Rehan.dev — Personal Portfolio website hero section" width="1902" height="896" loading="lazy" class="project-img" onerror="this.style.display='none'" />
               </div>
-              <div class="pc-overlay-icon"><i class="ri-layout-grid-line"></i></div>
+              <div class="pc-overlay-icon" aria-hidden="true"><i class="ri-code-s-slash-line"></i></div>
             </div>
             <div class="pc-body">
               <div class="pc-tech-stack">
                 <span class="pc-tag">HTML5</span>
                 <span class="pc-tag">CSS3</span>
                 <span class="pc-tag">JavaScript</span>
-                <span class="pc-tag">LocalStorage</span>
               </div>
-              <h3 class="pc-title">Task Manager with Dashboard</h3>
+              <h3 class="pc-title">Rehan.dev — Personal Portfolio</h3>
               <p class="pc-desc">
-                A productivity app with a real-time dashboard showing total, completed, and pending tasks.
-                Supports add, edit, delete, priority tagging, filtering, and full localStorage persistence.
+                A responsive personal developer portfolio showcasing my technical skills, education, projects and
+                professional journey. Built with a modern dark interface, tab-based navigation and responsive layouts.
               </p>
               <div class="pc-actions">
-                <a href="https://github.com/mdrehaninamdar0777-design" target="_blank" rel="noopener" class="pc-btn pc-btn--github">
-                  <i class="ri-github-fill"></i> GitHub
+                <a href="https://github.com/mdrehaninamdar0777-design/rehan-portfolio" target="_blank" rel="noopener noreferrer" class="pc-btn pc-btn--github">
+                  <i class="ri-github-fill" aria-hidden="true"></i> GitHub
                 </a>
-                <a href="#" class="pc-btn pc-btn--live">
-                  <i class="ri-external-link-line"></i> Live Demo
+                <a href="https://rehan-portfolio-brown.vercel.app/" target="_blank" rel="noopener noreferrer" class="pc-btn pc-btn--live">
+                  <i class="ri-external-link-line" aria-hidden="true"></i> Live Demo
                 </a>
               </div>
             </div>
@@ -433,64 +528,69 @@
     <section class="tab-panel" id="tab-contact">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-label">// 04. contact</span>
           <h2 class="section-title">Get In Touch</h2>
         </div>
 
         <div class="contact-grid">
           <div class="contact-info reveal">
             <p class="contact-intro">
-              I'm currently open to internships, collaborations, and junior frontend roles.
-              Whether you have a project in mind or just want to say hi — my inbox is always open!
+              I'm currently open to software engineering internships, web development opportunities and
+              collaborations. Whether you have a project in mind or just want to connect, feel free to reach out.
             </p>
             <div class="contact-links">
-              <a href="mailto:md.rehaninamdar0777@gmail.com" class="contact-item">
-                <div class="contact-icon"><i class="ri-mail-fill"></i></div>
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=md.rehaninamdar0777%40gmail.com" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-icon"><i class="ri-mail-fill" aria-hidden="true"></i></div>
                 <div>
                   <span class="contact-item-label">Email</span>
                   <span class="contact-item-value">md.rehaninamdar0777@gmail.com</span>
                 </div>
               </a>
-              <a href="https://github.com/mdrehaninamdar0777-design" target="_blank" rel="noopener" class="contact-item">
-                <div class="contact-icon"><i class="ri-github-fill"></i></div>
+              <a href="https://github.com/mdrehaninamdar0777-design" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-icon"><i class="ri-github-fill" aria-hidden="true"></i></div>
                 <div>
                   <span class="contact-item-label">GitHub</span>
                   <span class="contact-item-value">mdrehaninamdar0777-design</span>
                 </div>
               </a>
-              <a href="https://www.linkedin.com/in/mohammed-rehan-inamdar-867485394/" target="_blank" rel="noopener" class="contact-item">
-                <div class="contact-icon"><i class="ri-linkedin-fill"></i></div>
+              <a href="https://www.linkedin.com/in/md-rehan-inamdar/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-icon"><i class="ri-linkedin-fill" aria-hidden="true"></i></div>
                 <div>
                   <span class="contact-item-label">LinkedIn</span>
-                  <span class="contact-item-value">Mohammed Rehan Inamdar</span>
+                  <span class="contact-item-value">linkedin.com/in/md-rehan-inamdar</span>
                 </div>
               </a>
             </div>
           </div>
 
           <div class="contact-form-wrap reveal">
-            <div class="contact-form">
+            <form class="contact-form" id="contactForm" novalidate>
+              <input type="checkbox" name="botcheck" id="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
               <div class="form-group">
                 <label for="fname">Your Name</label>
-                <input type="text" id="fname" placeholder="Mohammed Rehan" />
+                <input type="text" id="fname" name="name" autocomplete="name" required minlength="2" maxlength="100" placeholder="Mohammed Rehan" aria-describedby="fname-error" />
+                <span class="field-error" id="fname-error" aria-live="polite"></span>
               </div>
               <div class="form-group">
                 <label for="femail">Your Email</label>
-                <input type="email" id="femail" placeholder="hello@example.com" />
+                <input type="email" id="femail" name="email" autocomplete="email" required placeholder="hello@example.com" aria-describedby="femail-error" />
+                <span class="field-error" id="femail-error" aria-live="polite"></span>
               </div>
               <div class="form-group">
                 <label for="fsubject">Subject</label>
-                <input type="text" id="fsubject" placeholder="Project Collaboration" />
+                <input type="text" id="fsubject" name="subject" required minlength="3" maxlength="150" placeholder="Project Collaboration" aria-describedby="fsubject-error" />
+                <span class="field-error" id="fsubject-error" aria-live="polite"></span>
               </div>
               <div class="form-group">
                 <label for="fmessage">Message</label>
-                <textarea id="fmessage" rows="5" placeholder="Tell me about your project..."></textarea>
+                <textarea id="fmessage" name="message" rows="5" required minlength="10" maxlength="3000" placeholder="Tell me about your project..." aria-describedby="fmessage-error"></textarea>
+                <span class="field-error" id="fmessage-error" aria-live="polite"></span>
               </div>
-              <button type="button" class="btn-send" id="sendBtn">
-                <span>Send Message</span>
-                <i class="ri-send-plane-fill"></i>
+              <button type="submit" class="btn-send" id="sendBtn">
+                <span class="btn-send-text">Send Message</span>
+                <i class="ri-send-plane-fill btn-send-icon" aria-hidden="true"></i>
               </button>
-            </div>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
           </div>
         </div>
       </div>
@@ -507,9 +607,9 @@
         </a>
         <p class="footer-copy">© 2026 Mohammed Rehan Inamdar — Built with ❤️ &amp; code</p>
         <div class="footer-socials">
-          <a href="https://github.com/mdrehaninamdar0777-design" target="_blank" rel="noopener" aria-label="GitHub"><i class="ri-github-fill"></i></a>
-          <a href="https://www.linkedin.com/in/mohammed-rehan-inamdar-867485394/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
-          <a href="mailto:md.rehaninamdar0777@gmail.com" aria-label="Email"><i class="ri-mail-fill"></i></a>
+          <a href="https://github.com/mdrehaninamdar0777-design" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="ri-github-fill" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/md-rehan-inamdar/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="ri-linkedin-fill" aria-hidden="true"></i></a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=md.rehaninamdar0777%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="ri-mail-fill" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>

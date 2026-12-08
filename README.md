@@ -1,187 +1,101 @@
-# 🌐 Rehan.dev — Personal Portfolio Website
+# Rehan.dev — Personal Portfolio Website
 
-A fully responsive personal portfolio website built to showcase my projects, skills, and development journey. Features a clean dark developer aesthetic, tab-based SPA navigation, and optimized performance.
+A responsive personal developer portfolio built with vanilla HTML5, CSS3, and JavaScript to showcase my projects, technical skills, and academic journey.
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-264DE4?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-
----
-
-## 📸 Preview
-
-> Open `index.html` in your browser to view the site locally.
+- **Production URL:** [https://rehan-portfolio-brown.vercel.app](https://rehan-portfolio-brown.vercel.app)
+- **GitHub Repository:** [https://github.com/mdrehaninamdar0777-design/rehan-portfolio](https://github.com/mdrehaninamdar0777-design/rehan-portfolio)
 
 ---
 
-## ✨ Features
+## Features
 
-- **Tab-based SPA Navigation** — clicking navbar items shows only the selected section; no page scrolling
-- **Responsive Design** — fully optimized for desktop, tablet, and mobile
-- **Smooth Reveal Animations** — elements animate in as sections become active
-- **Animated Hero Section** — gradient name, blinking cursor, floating badge, and orb effects
-- **Skills Section** — animated progress bars per technology
-- **Projects Section** — project cards with image previews, tech stack tags, and action buttons
-- **Working Contact Form** — client-side validation with toast notification feedback
-- **Favicon & Logo** — custom Rehan.Dev branding in navbar and browser tab
-- **Dark Developer Theme** — `#080c12` base with cyber blue (`#3b82f6`) accent
+- **Tab-Based SPA Navigation** — Instant switching across Home, About, Skills, Projects, and Contact panels without page reloads.
+- **Responsive Design** — Optimized for desktop, tablet, and mobile screens (`320px`, `375px`, `768px`, `1024px`, and wide desktop).
+- **Dark Developer Theme** — `#080c12` base background with `#3b82f6` cyber blue accents, `Poppins`, `Inter`, and `Fira Code` typography.
+- **24 Categorized Skills** — Organized into 7 filterable categories (`All`, `Programming`, `Frontend`, `Backend`, `Database`, `Authentication`, `Tools`, `CS Fundamentals`) with locally stored authentic SVG brand logos and Remix Icons.
+- **Showcased Projects** — Featured BuildStack card and grid cards for SpendWise and Rehan.dev with verified repository and live demo links.
+- **Accessible & SEO-Ready** — Canonical URL, Open Graph/Twitter metadata, keyboard focus indicators, `prefers-reduced-motion` support, and accessible mobile menu states.
+- **Resume Download** — Direct download of `resume.pdf` as `Mohammed_Rehan_Inamdar_Resume.pdf` from the desktop navbar, mobile menu, and hero section.
+- **Web3Forms Contact Form & Direct Gmail Links** — Client-side validation, spam honeypot, and async Web3Forms submission, paired with direct Gmail compose links across the Hero, Contact, and Footer sections.
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
-```
-portfolio_project/
-│
-├── index.html              # Main HTML — all sections and tab panels
-├── style.css               # All styles — variables, layout, components
-├── script.js               # Tab navigation, animations, form, LocalStorage apps
-│
-├── assets/
-│   └── images/
-│       ├── portfolio.png   # Portfolio project screenshot
-│       ├── SpendWise.png   # SpendWise project screenshot
-│       └── Task.png        # Task Manager project screenshot
-│
-├── images/
-│   ├── logo-full.png       # Full navbar logo (Rehan.Dev)
-│   ├── logo-icon.png       # Icon-only logo (used for favicon)
-│   └── profile.jpg         # Profile photo
-│
+```text
+rehan-portfolio/
+├── index.html              # Main HTML — navbar, 5 tab panels, footer, toast
+├── style.css               # Design tokens, layout, components, responsive rules
+├── script.js               # Tab navigation, reveal animations, mobile menu, form & toast
+├── README.md               # Project documentation
+├── resume.pdf              # Professional resume PDF (downloaded as Mohammed_Rehan_Inamdar_Resume.pdf)
 ├── favicon.ico             # Browser tab icon
-├── favicon.png             # Fallback favicon
-├── favicon-32.png          # 32×32 favicon
-└── resume.pdf              # Downloadable resume
+├── favicon.png             # 64x64 favicon
+├── favicon-32.png          # 32x32 favicon
+└── images/
+    ├── logo-full.png       # Navbar brand logo
+    ├── logo-icon.png       # Icon-only brand logo
+    ├── profile.jpg         # Profile photograph
+    ├── buildstack.png      # BuildStack featured project screenshot
+    ├── portfolio.png       # Rehan.dev portfolio screenshot
+    ├── spendwise.png       # SpendWise screenshot
+    └── icons/              # Local SVG brand logos for the Skills section
 ```
 
 ---
 
-## 🚀 Getting Started
+## Getting Started (VS Code Live Server)
 
-### View Locally
+No build tools or package installations are required.
 
-No build tools or dependencies required.
-
-1. **Download or clone** this repository:
+1. **Clone the repository:**
    ```bash
-   git clone https://github.com/mdrehaninamdar0777-design/portfolio.git
+   git clone https://github.com/mdrehaninamdar0777-design/rehan-portfolio.git
+   cd rehan-portfolio
    ```
-
-2. **Open** `index.html` in any modern browser:
-   ```bash
-   # Using VS Code Live Server (recommended)
-   # Right-click index.html → "Open with Live Server"
-
-   # Or simply double-click index.html
-   ```
-
-That's it — no npm install, no build step.
+2. **Open in VS Code** and right-click `index.html` → **"Open with Live Server"** (or use the **Go Live** button in the VS Code status bar).
 
 ---
 
-## 🧭 Navigation Sections
+## Projects Showcased
 
-| Tab | Content |
-|-----|---------|
-| **Home** | Hero section with name, tagline, CTA buttons, and social links |
-| **About** | Personal info cards, bio, and stats (projects, skills, year) |
-| **Skills** | Skill cards with animated progress bars |
-| **Projects** | Project cards with screenshots, descriptions, and links |
-| **Contact** | Contact info + message form with validation |
-
----
-
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
-|-----------|---------|
-| HTML5 | Semantic structure and tab panel layout |
-| CSS3 | Custom properties, grid/flexbox, animations |
-| JavaScript (ES6+) | Tab switching, reveal animations, form validation |
-| LocalStorage | Data persistence for embedded apps |
-| Google Fonts | Poppins · Inter · Fira Code |
-| Remix Icons | Icon library via CDN |
+1. **BuildStack — Developer Learning Platform (Featured)**
+   - Full-stack learning platform with structured career roadmaps, curated video/doc resources, original study notes, server-scored quizzes, practice challenges, personal notes, bookmarks, and progress tracking.
+   - **Tech:** Next.js, React, Tailwind CSS, Node.js, Express.js, MongoDB Atlas, Firebase Auth
+   - **Repo:** [github.com/mdrehaninamdar0777-design/buildstack](https://github.com/mdrehaninamdar0777-design/buildstack)
+   - **Live:** [buildstack-alpha.vercel.app](https://buildstack-alpha.vercel.app/)
+2. **SpendWise — Personal Expense Tracker**
+   - Personal finance management app with Firebase Authentication (email/password, Google sign-in, password reset), user-specific local records, summaries, transaction history, CSV import/export, and JSON backup.
+   - **Tech:** HTML5, CSS3, JavaScript, Firebase Authentication, LocalStorage
+   - **Repo:** [github.com/mdrehaninamdar0777-design/SpendWise-Aoo](https://github.com/mdrehaninamdar0777-design/SpendWise-Aoo)
+   - **Live:** [spend-wise-aoo.vercel.app](https://spend-wise-aoo.vercel.app/)
+3. **Rehan.dev — Personal Portfolio**
+   - Personal developer portfolio with tab-based navigation, categorized skills, and responsive layouts.
+   - **Tech:** HTML5, CSS3, JavaScript
+   - **Repo:** [github.com/mdrehaninamdar0777-design/rehan-portfolio](https://github.com/mdrehaninamdar0777-design/rehan-portfolio)
+   - **Live:** [rehan-portfolio-brown.vercel.app](https://rehan-portfolio-brown.vercel.app/)
 
 ---
 
-## 📁 Projects Showcased
+## Contact Integration
 
-### 🌐 Rehan.dev — Personal Portfolio *(this site)*
-> A fully responsive portfolio with tab-based navigation, skill animations, and project showcases.
-- **Tech:** HTML5, CSS3, JavaScript
-
-### 💰 SpendWise — Expense Tracker
-> Log income and expenses, track real-time balance, filter transactions. Data saved with LocalStorage.
-- **Tech:** HTML5, CSS3, JavaScript, LocalStorage
-
-### 📋 Task Manager with Dashboard
-> Add, edit, delete, and complete tasks with priority levels. Live dashboard shows total/completed/pending counts.
-- **Tech:** HTML5, CSS3, JavaScript, LocalStorage
+- **Contact Form:** Uses the Web3Forms API (`POST https://api.web3forms.com/submit`) with client-side field validation, loading states, duplicate-submission prevention, a 15-second request timeout, and a hidden honeypot field.
+- **Direct Email Links:** Hero, Contact, and Footer email links open Gmail compose (`https://mail.google.com/mail/?view=cm&fs=1&to=md.rehaninamdar0777%40gmail.com`) in a new tab with `rel="noopener noreferrer"`.
 
 ---
 
-## 🖼️ Adding Project Screenshots
+## Icon Asset Sources
 
-Place your own screenshots inside `assets/images/` with these exact filenames:
-
-```
-assets/images/portfolio.png    ← screenshot of your portfolio
-assets/images/SpendWise.png    ← screenshot of SpendWise
-assets/images/Task.png         ← screenshot of Task Manager
-```
-
-**Recommended size:** `1280×800px` (PNG format preferred for dark backgrounds)
-
-> If an image file is missing, the card falls back to its CSS-illustrated preview automatically.
+- **Devicon** (`jsdelivr` CDN, MIT License) — Local SVGs in `images/icons/` for C, Java, JavaScript, HTML5, CSS3, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, Mongoose, Firebase, Git, GitHub, and VS Code.
+- **Simple Icons** (`cdn.simpleicons.org`, CC0 1.0) — Local SVGs in `images/icons/` for MongoDB Atlas, JWT, npm, and Vercel.
+- **Remix Icon v4.2.0** (`jsdelivr` CDN, Apache-2.0) — UI icons and conceptual CS/storage/API skill icons.
 
 ---
 
-## 🎨 Customization
+## Contact
 
-All design tokens are defined as CSS variables in `style.css`:
+**Mohammed Rehan Inamdar** — Web Developer
 
-```css
-:root {
-  --bg-primary:    #080c12;   /* Main background */
-  --bg-secondary:  #0d1421;   /* Section alt background */
-  --accent:        #3b82f6;   /* Primary blue accent */
-  --text-primary:  #f1f5f9;   /* Main text */
-  --text-secondary:#94a3b8;   /* Muted text */
-  --font-heading:  'Poppins', sans-serif;
-  --font-body:     'Inter', sans-serif;
-  --font-mono:     'Fira Code', monospace;
-}
-```
-
-To change the accent color across the entire site, update `--accent` only.
-
----
-
-## 📱 Responsive Breakpoints
-
-| Breakpoint | Behaviour |
-|-----------|-----------|
-| `> 1024px` | Full two-column hero, side-by-side grids |
-| `≤ 1024px` | Single column hero, stacked about/contact grids |
-| `≤ 768px` | Hamburger menu, single column projects |
-| `≤ 480px` | Stacked buttons, full-width form inputs |
-
----
-
-## 📬 Contact
-
-**Mohammed Rehan Inamdar**
-
-- 📧 Email: [md.rehaninamdar0777@gmail.com](mailto:md.rehaninamdar0777@gmail.com)
-- 💼 LinkedIn: [Mohammed Rehan Inamdar](https://www.linkedin.com/in/mohammed-rehan-inamdar-867485394/)
-- 🐙 GitHub: [mdrehaninamdar0777-design](https://github.com/mdrehaninamdar0777-design)
-
----
-
-## 📄 License
-
-This project is open source and available for personal and educational use.
-
----
-
-<p align="center">Built with ❤️ & code by <strong>Mohammed Rehan Inamdar</strong></p>
+- Email: [md.rehaninamdar0777@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=md.rehaninamdar0777%40gmail.com)
+- LinkedIn: [linkedin.com/in/md-rehan-inamdar](https://www.linkedin.com/in/md-rehan-inamdar/)
+- GitHub: [github.com/mdrehaninamdar0777-design](https://github.com/mdrehaninamdar0777-design)
